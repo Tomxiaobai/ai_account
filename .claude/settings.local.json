@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Read(//Users/bytedance/Desktop/code/**)",
+      "Bash(rm -rf hi_travel_temp)",
+      "Bash(cp:*)",
+      "Bash(npm install:*)",
+      "Bash(timeout 15 npm run:*)",
+      "Bash(git init:*)",
+      "Bash(git:*)"
+    ]
+  }
+}
