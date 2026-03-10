@@ -1,5 +1,5 @@
-import { motion, useMotionValue, useTransform, PanInfo } from 'framer-motion'
-import { ReactNode } from 'react'
+import { motion, useMotionValue, useTransform, type PanInfo } from 'framer-motion'
+import type { ReactNode } from 'react'
 
 interface SwipeableItemProps {
   children: ReactNode

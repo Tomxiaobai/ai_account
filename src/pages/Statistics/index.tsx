@@ -86,13 +86,13 @@ export default function Statistics() {
                   outerRadius={80}
                   innerRadius={45}
                   paddingAngle={3}
-                  label={({ categoryName, percentage }) => `${categoryName} ${percentage.toFixed(0)}%`}
+                  label={(props: any) => `${props.categoryName} ${props.percentage.toFixed(0)}%`}
                 >
                   {pieData.map((entry, i) => (
                     <Cell key={i} fill={entry.categoryColor} />
                   ))}
                 </Pie>
-                <Tooltip formatter={(value: number) => `¥${value.toFixed(2)}`} />
+                <Tooltip formatter={(value: any) => `¥${Number(value).toFixed(2)}`} />
               </PieChart>
             </ResponsiveContainer>
           </GlassCard>
@@ -110,7 +110,7 @@ export default function Statistics() {
                 <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                 <XAxis dataKey="date" tick={{ fontSize: 10 }} tickFormatter={(v) => v.split('-')[2]} />
                 <YAxis tick={{ fontSize: 10 }} />
-                <Tooltip formatter={(value: number) => `¥${value.toFixed(2)}`} />
+                <Tooltip formatter={(value: any) => `¥${Number(value).toFixed(2)}`} />
                 <Line type="monotone" dataKey="expense" stroke="#f43f5e" strokeWidth={2} dot={false} name="支出" />
                 <Line type="monotone" dataKey="income" stroke="#10b981" strokeWidth={2} dot={false} name="收入" />
               </LineChart>

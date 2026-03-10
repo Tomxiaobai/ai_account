@@ -128,7 +128,7 @@ export async function exportPDF(transactions: Transaction[], categories: Categor
 }
 
 // ============ PPT 导出 ============
-export async function exportPPT(transactions: Transaction[], categories: Category[], stats: Stats | null) {
+export async function exportPPT(transactions: Transaction[], _categories: Category[], stats: Stats | null) {
   const pptx = new PptxGenJS()
   pptx.layout = 'LAYOUT_16x9'
 

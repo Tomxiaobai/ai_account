@@ -15,10 +15,10 @@ export const categoryService = {
   },
 
   async update(id: string, data: Partial<Category>): Promise<void> {
-    await db.categories.update(id, data)
+    await db.categories.update(Number(id) as any, data)
   },
 
   async delete(id: string): Promise<void> {
-    await db.categories.delete(id)
+    await db.categories.delete(Number(id) as any)
   },
 }

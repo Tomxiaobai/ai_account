@@ -27,15 +27,15 @@ export const recordService = {
   },
 
   async getById(id: string): Promise<Transaction | undefined> {
-    return db.transactions.get(id)
+    return db.transactions.get(Number(id) as any)
   },
 
   async update(id: string, data: Partial<Transaction>): Promise<void> {
-    await db.transactions.update(id, data)
+    await db.transactions.update(Number(id) as any, data)
   },
 
   async delete(id: string): Promise<void> {
-    await db.transactions.delete(id)
+    await db.transactions.delete(Number(id) as any)
   },
 
   async getStats(range: DateRange): Promise<Stats> {
